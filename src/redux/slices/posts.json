@@ -1,0 +1,495 @@
+[
+  {
+    "id": 1,
+    "title": "UX review presentations",
+    "excerpt": "How do you create compelling presentations that wow your colleagues and impress your managers?",
+    "author": "Olivia Rhye",
+    "date": "Sunday , 1 Jan 2023",
+    "image": "/ux-review.png",
+    "categories": [
+      { "name": "Design", "color": "purple" },
+      { "name": "Research", "color": "blue" },
+      { "name": "Presentation", "color": "pink" }
+    ],
+    "sections": [
+      {
+        "heading": "Start with the story",
+        "image": "/mental-models.png",
+        "content": "A UX review is easier to follow when it opens with the user problem, then walks through the evidence before showing any screen."
+      },
+      {
+        "heading": "Show the evidence",
+        "image": "/collaboration.png",
+        "content": "Short quotes, a few session clips and one clear metric persuade managers more than a long list of findings."
+      },
+      {
+        "heading": "End with a decision",
+        "image": "/linear.png",
+        "content": "Close with the change you recommend, what it costs and who needs to agree before work can start."
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Migrating to Linear 101",
+    "excerpt": "Linear helps streamline software projects, sprints, tasks, and bug tracking. Here’s how to get...",
+    "author": "Phoenix Baker",
+    "date": "Sunday , 1 Jan 2023",
+    "image": "/linear.png",
+    "categories": [
+      { "name": "Design", "color": "sky" },
+      { "name": "Research", "color": "pink" }
+    ],
+    "sections": [
+      {
+        "heading": "Clean up the backlog",
+        "image": "/mental-models.png",
+        "content": "Close stale tickets before importing anything, so the new workspace starts with work the team still cares about."
+      },
+      {
+        "heading": "Map your workflow",
+        "image": "/linear.png",
+        "content": "Keep the number of states small. Backlog, in progress, in review and done cover most teams."
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Building your API Stack",
+    "excerpt": "The rise of RESTful APIs has been met by a rise in tools for creating, testing, and manag...",
+    "author": "Lana Steiner",
+    "date": "Sunday , 1 Jan 2023",
+    "image": "/api-stack.png",
+    "categories": [
+      { "name": "Design", "color": "green" },
+      { "name": "Research", "color": "pink" }
+    ],
+    "sections": [
+      {
+        "heading": "Design the contract",
+        "image": "/api-stack.png",
+        "content": "Agree on resources, status codes and error shapes before writing handlers. An OpenAPI file keeps everyone aligned."
+      },
+      {
+        "heading": "Test and monitor",
+        "image": "/javascript.png",
+        "content": "Automated contract tests catch breaking changes early, and request logs show how clients really use the API."
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Grid system for better Design User Interface",
+    "excerpt": "A grid system is a design tool used to arrange content on a webpage.",
+    "excerptMore": "It is a series of vertical and horizontal lines that create a matrix of intersecting points, which can be used to align and organize page elements. Grid systems are used to create a consistent look and feel across a website, and can help to make the layout more visually appealing and easier to navigate.",
+    "author": "Olivia Rhye",
+    "date": "Sunday , 1 Jan 2023",
+    "image": "/grid-system.png",
+    "categories": [
+      { "name": "Design", "color": "purple" },
+      { "name": "Interface", "color": "pink" }
+    ],
+    "sections": [
+      {
+        "heading": "Columns and gutters",
+        "image": "/grid-system.png",
+        "content": "A twelve column grid divides evenly into halves, thirds and quarters, which makes responsive layouts simple."
+      },
+      {
+        "heading": "Spacing rhythm",
+        "image": "/wireframing.png",
+        "content": "Using one spacing scale for gutters and margins makes unrelated sections feel like parts of the same page."
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Bill Walsh leadership lessons",
+    "excerpt": "Like to know the secrets of transforming a 2-14 team into a 3x Super Bowl winning Dynasty?",
+    "author": "Alec Whitten",
+    "date": "Sunday , 1 Jan 2023",
+    "image": "/bill-walsh.png",
+    "categories": [
+      { "name": "Leadership", "color": "purple" },
+      { "name": "Management", "color": "navy" },
+      { "name": "Presentation", "color": "pink" }
+    ],
+    "sections": [
+      {
+        "heading": "Set the standard",
+        "image": "/bill-walsh.png",
+        "content": "Walsh described in detail how every role should be performed and let results follow from those habits."
+      },
+      {
+        "heading": "Teach constantly",
+        "image": "/collaboration.png",
+        "content": "He treated coaching as teaching, with short feedback loops and clear expectations."
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "title": "PM mental models",
+    "excerpt": "Mental models are simple expressions of complex processes or relationships.",
+    "author": "Demi Wilkinson",
+    "date": "Sunday , 1 Jan 2023",
+    "image": "/mental-models.png",
+    "categories": [
+      { "name": "Product", "color": "sky" },
+      { "name": "Research", "color": "blue" },
+      { "name": "Frameworks", "color": "orange" }
+    ],
+    "sections": [
+      {
+        "heading": "First principles",
+        "image": "/mental-models.png",
+        "content": "Break a problem into facts you can verify, then rebuild the solution from them."
+      },
+      {
+        "heading": "Second order effects",
+        "image": "/linear.png",
+        "content": "Ask what happens after the first result, because a feature that lifts one number may lower another."
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "title": "What is Wireframing?",
+    "excerpt": "Introduction to Wireframing and its Principles. Learn from the best in the industry.",
+    "author": "Candice Wu",
+    "date": "Sunday , 1 Jan 2023",
+    "image": "/wireframing.png",
+    "categories": [
+      { "name": "Design", "color": "purple" },
+      { "name": "Research", "color": "blue" },
+      { "name": "Presentation", "color": "pink" }
+    ],
+    "sections": [
+      {
+        "heading": "Low fidelity first",
+        "image": "/wireframing.png",
+        "content": "Boxes and placeholder text keep the discussion on structure instead of colors."
+      },
+      {
+        "heading": "Test early",
+        "image": "/collaboration.png",
+        "content": "Put the wireframe in front of a few users before anyone spends time on visual design."
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "title": "How collaboration makes us better designers",
+    "excerpt": "Collaboration can make our teams stronger, and our individual designs better.",
+    "author": "Natali Craig",
+    "date": "Sunday , 1 Jan 2023",
+    "image": "/collaboration.png",
+    "categories": [
+      { "name": "Design", "color": "purple" },
+      { "name": "Research", "color": "blue" },
+      { "name": "Presentation", "color": "pink" }
+    ],
+    "sections": [
+      {
+        "heading": "Critique with purpose",
+        "image": "/collaboration.png",
+        "content": "Say what goal the design serves before asking for feedback, so comments stay useful."
+      },
+      {
+        "heading": "Pair on hard problems",
+        "image": "/mental-models.png",
+        "content": "Two people sketching together often find options neither would reach alone."
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "title": "Our top 10 Javascript frameworks to use",
+    "excerpt": "JavaScript frameworks make development easy with extensive features and functionalities.",
+    "author": "Drew Cano",
+    "date": "Sunday , 1 Jan 2023",
+    "image": "/javascript.png",
+    "categories": [
+      { "name": "Software Development", "color": "green" },
+      { "name": "Tools", "color": "pink" },
+      { "name": "SaaS", "color": "rose" }
+    ],
+    "sections": [
+      {
+        "heading": "How we compared",
+        "image": "/javascript.png",
+        "content": "We looked at learning curve, documentation, community size and long term maintenance."
+      },
+      {
+        "heading": "Choosing one",
+        "image": "/api-stack.png",
+        "content": "Pick the framework your team can maintain, then learn it well."
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "title": "Podcast: Creating a better CX Community",
+    "excerpt": "Starting a community doesn’t need to be complicated, but how do you get started?",
+    "author": "Orlando Diggs",
+    "date": "Sunday , 1 Jan 2023",
+    "image": "/podcast.png",
+    "categories": [
+      { "name": "Podcasts", "color": "purple" },
+      { "name": "Customer Success", "color": "navy" },
+      { "name": "Presentation", "color": "pink" }
+    ],
+    "sections": [
+      {
+        "heading": "Begin small",
+        "image": "/podcast.png",
+        "content": "A monthly call with ten engaged customers teaches more than an empty forum."
+      },
+      {
+        "heading": "Keep a rhythm",
+        "image": "/linear.png",
+        "content": "Publish a simple calendar so members know when to show up."
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "title": "State management with Redux Toolkit",
+    "excerpt": "Slices keep your reducers and actions together and remove most of the boilerplate.",
+    "author": "Drew Cano",
+    "date": "Wednesday , 28 Dec 2022",
+    "image": "/javascript.png",
+    "categories": [
+      { "name": "Software Development", "color": "green" },
+      { "name": "Tools", "color": "pink" }
+    ],
+    "sections": [
+      {
+        "heading": "Create a slice",
+        "image": "/javascript.png",
+        "content": "Define the initial state and reducers, and the action creators are generated for you."
+      },
+      {
+        "heading": "Read with selectors",
+        "image": "/api-stack.png",
+        "content": "Selectors keep components independent from the shape of the store."
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "title": "Designing for dark mode",
+    "excerpt": "A dark theme is more than inverted colors. Contrast and depth need their own rules.",
+    "author": "Candice Wu",
+    "date": "Saturday , 24 Dec 2022",
+    "image": "/wireframing.png",
+    "categories": [
+      { "name": "Design", "color": "purple" },
+      { "name": "Interface", "color": "pink" }
+    ],
+    "sections": [
+      {
+        "heading": "Pick the surfaces",
+        "image": "/wireframing.png",
+        "content": "Use a deep navy or gray for the page and slightly lighter shades for raised elements."
+      },
+      {
+        "heading": "Check contrast",
+        "image": "/grid-system.png",
+        "content": "Test every text color against its background, including tags and disabled states."
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "title": "Writing components with TypeScript",
+    "excerpt": "Typed props document your components and catch mistakes before the browser does.",
+    "author": "Lana Steiner",
+    "date": "Tuesday , 20 Dec 2022",
+    "image": "/api-stack.png",
+    "categories": [
+      { "name": "Software Development", "color": "green" },
+      { "name": "Frameworks", "color": "orange" }
+    ],
+    "sections": [
+      {
+        "heading": "Describe the props",
+        "image": "/api-stack.png",
+        "content": "An interface next to each component shows exactly what it needs."
+      },
+      {
+        "heading": "Use union types",
+        "image": "/javascript.png",
+        "content": "Unions such as variant names prevent values that the component cannot render."
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "title": "Planning a product roadmap",
+    "excerpt": "A roadmap communicates direction and priorities, not a promise for every date.",
+    "author": "Demi Wilkinson",
+    "date": "Friday , 16 Dec 2022",
+    "image": "/mental-models.png",
+    "categories": [
+      { "name": "Product", "color": "sky" },
+      { "name": "Management", "color": "navy" }
+    ],
+    "sections": [
+      {
+        "heading": "Outcomes first",
+        "image": "/mental-models.png",
+        "content": "Group work by the result you want to achieve."
+      },
+      {
+        "heading": "Review often",
+        "image": "/linear.png",
+        "content": "Revisit the roadmap every few weeks as you learn."
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "title": "Running better user interviews",
+    "excerpt": "Good questions ask about real past behavior instead of imagined future choices.",
+    "author": "Phoenix Baker",
+    "date": "Monday , 12 Dec 2022",
+    "image": "/linear.png",
+    "categories": [
+      { "name": "Research", "color": "blue" },
+      { "name": "Product", "color": "sky" }
+    ],
+    "sections": [
+      {
+        "heading": "Prepare a guide",
+        "image": "/linear.png",
+        "content": "List topics rather than a strict script."
+      },
+      {
+        "heading": "Listen more",
+        "image": "/podcast.png",
+        "content": "Leave silence after an answer, since people often add the most useful detail then."
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "title": "Building a design system",
+    "excerpt": "Shared tokens and components help teams ship consistent screens much faster.",
+    "author": "Olivia Rhye",
+    "date": "Thursday , 8 Dec 2022",
+    "image": "/grid-system.png",
+    "categories": [
+      { "name": "Design", "color": "purple" },
+      { "name": "Tools", "color": "pink" }
+    ],
+    "sections": [
+      {
+        "heading": "Start with tokens",
+        "image": "/grid-system.png",
+        "content": "Name your colors, type sizes and spacing steps."
+      },
+      {
+        "heading": "Document usage",
+        "image": "/collaboration.png",
+        "content": "Show when to use each component and when not to."
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "title": "Remote team rituals that work",
+    "excerpt": "A few predictable habits keep distributed teams connected without extra meetings.",
+    "author": "Natali Craig",
+    "date": "Sunday , 4 Dec 2022",
+    "image": "/collaboration.png",
+    "categories": [
+      { "name": "Leadership", "color": "purple" },
+      { "name": "Management", "color": "navy" }
+    ],
+    "sections": [
+      {
+        "heading": "Written updates",
+        "image": "/ux-review.png",
+        "content": "A short weekly note replaces most status calls."
+      },
+      {
+        "heading": "Demo days",
+        "image": "/collaboration.png",
+        "content": "Showing unfinished work invites help early."
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "title": "Pricing lessons for SaaS founders",
+    "excerpt": "Your price tells customers who the product is for, so test it like any feature.",
+    "author": "Alec Whitten",
+    "date": "Wednesday , 30 Nov 2022",
+    "image": "/bill-walsh.png",
+    "categories": [
+      { "name": "SaaS", "color": "rose" },
+      { "name": "Product", "color": "sky" }
+    ],
+    "sections": [
+      {
+        "heading": "Value metric",
+        "image": "/bill-walsh.png",
+        "content": "Charge for something that grows as the customer succeeds."
+      },
+      {
+        "heading": "Simple tiers",
+        "image": "/mental-models.png",
+        "content": "Three clear plans are easier to compare than six."
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "title": "Measuring customer success",
+    "excerpt": "Track the signals that show customers are reaching their goals, not only logins.",
+    "author": "Orlando Diggs",
+    "date": "Saturday , 26 Nov 2022",
+    "image": "/podcast.png",
+    "categories": [
+      { "name": "Customer Success", "color": "navy" },
+      { "name": "Research", "color": "blue" }
+    ],
+    "sections": [
+      {
+        "heading": "Pick a health score",
+        "image": "/podcast.png",
+        "content": "Combine usage, support history and renewal intent."
+      },
+      {
+        "heading": "Act on it",
+        "image": "/linear.png",
+        "content": "Decide who reaches out when the score drops."
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "title": "A calmer desk setup for focus",
+    "excerpt": "Small changes to light, cables and screen height can make long sessions easier.",
+    "author": "Phoenix Baker",
+    "date": "Tuesday , 22 Nov 2022",
+    "image": "/ux-review.png",
+    "categories": [
+      { "name": "Design", "color": "purple" },
+      { "name": "Tools", "color": "pink" }
+    ],
+    "sections": [
+      {
+        "heading": "Light and height",
+        "image": "/ux-review.png",
+        "content": "Place the top of the screen near eye level and avoid glare."
+      },
+      {
+        "heading": "Fewer things",
+        "image": "/api-stack.png",
+        "content": "Keep only what you use every day within reach."
+      }
+    ]
+  }
+]
