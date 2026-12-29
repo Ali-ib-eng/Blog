@@ -5,13 +5,15 @@ import { ArrowUpRightIcon } from './Icons'
 
 interface PostCardProps {
   post: Post
-  variant?: 'featured' | 'side' | 'wide' | 'grid'
+  variant?: 'featured' | 'side' | 'wide' | 'grid' | 'sidebar'
 }
+
 const CARD = {
   featured: 'flex flex-col gap-6 xl:gap-8',
   side: 'flex flex-col gap-6 md:flex-row',
   wide: 'flex flex-col gap-6 xl:grid xl:grid-cols-2 xl:gap-8',
   grid: 'flex flex-col gap-8',
+  sidebar: 'flex flex-col gap-8',
 }
 
 const IMAGE = {
@@ -19,6 +21,7 @@ const IMAGE = {
   side: 'h-[200px] w-full max-w-80 shrink-0 md:w-80',
   wide: 'h-[200px] w-full md:h-[188px] xl:h-[246px]',
   grid: 'h-60 w-full',
+  sidebar: 'h-[228px] w-full md:h-[204px]',
 }
 
 export default function PostCard({ post, variant = 'grid' }: PostCardProps) {
@@ -43,7 +46,7 @@ export default function PostCard({ post, variant = 'grid' }: PostCardProps) {
             className={`text-[#667085] dark:text-[#C0C5D0] ${isSide ? 'mt-2 line-clamp-3' : 'mt-3'} ${variant === 'wide' ? 'xl:pr-3' : ''}`}
           >
             {post.excerpt}
-            {post.excerptMore && <span className="hidden md:inline"> {post.excerptMore}</span>}
+            {post.excerptMore && variant !== 'sidebar' && <span className="hidden md:inline"> {post.excerptMore}</span>}
           </p>
 
           <ul className="mt-6 flex flex-wrap gap-2 max-md:-mr-6">

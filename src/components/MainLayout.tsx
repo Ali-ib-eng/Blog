@@ -1,10 +1,12 @@
 import { useEffect } from 'react'
 import { useSelector } from 'react-redux'
-import { Outlet } from 'react-router-dom'
+import { Outlet, ScrollRestoration } from 'react-router-dom'
 import Footer from './Footer'
 import Header, { type NavItem } from './Header'
 import type { RootState } from '../redux/store'
+
 const SITE_NAME = 'Your Name'
+
 const NAV_ITEMS: NavItem[] = [
   { label: 'Blog', to: '/' },
   { label: 'Projects', to: '/projects' },
@@ -34,6 +36,7 @@ export default function MainLayout() {
         <Outlet />
       </main>
       <Footer year={2023} links={SOCIAL_LINKS} />
+      <ScrollRestoration />
     </div>
   )
 }

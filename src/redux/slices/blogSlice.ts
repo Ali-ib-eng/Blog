@@ -17,8 +17,9 @@ export interface Category {
 }
 
 export interface PostSection {
-  heading: string
-  image: string
+  heading?: string
+  image?: string
+  caption?: string
   content: string
 }
 
